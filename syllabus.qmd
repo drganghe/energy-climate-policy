@@ -18,7 +18,7 @@ title: Syllabus
 
 **Email**: <gang.he@baruch.cuny.edu>	
 
-**Location**: Online 
+**Location**: Hybrid, in-person and online 
 
 
 {{< include /files/includes/_coursedescription.qmd >}}
