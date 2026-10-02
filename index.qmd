@@ -1,5 +1,5 @@
 ---
-title: "Energy and Climate Policy (Spring 2027)"
+title: "Energy and Climate Policy"
 image: "/files/images/hex-Energy-Climate-Policy.png"
 sidebar: false
 toc: false
