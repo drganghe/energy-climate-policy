@@ -12,12 +12,12 @@
       date: "2025-05-05"
       categories: [story]
 
-    # - path: https://marxe.baruch.cuny.edu/homepage/our-community/spotlight-archive/august-2025-student-spotlight-2/
-    #   image: https://marxe.baruch.cuny.edu/wp-content/uploads/sites/7/2025/08/ertgeffe-kately.jpg
-    #   title: "Kately Arriaga is a Summer Scholar Fellow at the United Nations Association of New York"
-    #   description: "Kately Arriaga shares her experience as a Summer Scholar Fellow at the United Nations Association of New York and classes and research at Marxe School."
-    #   date: "2025-08-15"
-    #   categories: [story] 
+    - path: https://newscenter.baruch.cuny.edu/news/baruch-college-mpa-graduate-begins-excelsior-service-fellowship/
+      image: https://newscenter.baruch.cuny.edu/wp-content/uploads/sites/24/2026/11/Zoe-Brianne-Clarke_2026-Excelsior-Service-Fellow.gif
+      title: "Baruch College MPA Graduate Begins Excelsior Service Fellowship"
+      description: "Zoe-Brianne Clarke (MPA ’26) is working at the New York State Department of Transportation’s Office of Sustainability in Albany."
+      date: "2026-11-13"
+      categories: [story]
 
     - path: https://www.linkedin.com/in/brendahernandezavila 
       image: /files/headshots/brenda-hernandez.jpg
