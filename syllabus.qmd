@@ -6,7 +6,7 @@ title: Syllabus
 <!--This is my personal clarity, please delete or replace with your own clarity-->
 {{< include /files/includes/_msclarity.qmd >}}
 
-## Course Information
+## Course Information (Spring 2027)
 
 **Marxe School of Public and International Affairs**
 
